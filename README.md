@@ -4,6 +4,20 @@
 
 A full-stack MERN application featuring user authentication, task CRUD operations, real-time updates via WebSockets, and responsive UI.
 
+## 🔗 Live Demo
+
+**🌐 Live Application:** [Add your Vercel URL here after deployment]
+
+**📡 API Endpoint:** [Add your Render URL here after deployment]
+
+**Test Instructions:**
+1. Click the live application link
+2. Register a new account
+3. Create, edit, and delete tasks
+4. Open another browser tab to see real-time updates!
+
+**Note:** Backend on Render free tier may take 30-60 seconds to wake up on first request.
+
 ## 🚀 Tech Stack
 
 - **Backend**: Node.js, Express.js, TypeScript, MongoDB, Socket.io, JWT
