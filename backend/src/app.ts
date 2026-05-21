@@ -14,10 +14,10 @@ export const createApp = (): Application => {
   // Security middleware
   app.use(helmet());
 
-  // CORS
+  // CORS - Allow all origins for now
   app.use(
     cors({
-      origin: config.cors.allowedOrigins,
+      origin: true, // Accepts all origins
       credentials: true,
     })
   );
