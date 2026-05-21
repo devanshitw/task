@@ -1,5 +1,5 @@
 import axios, { AxiosInstance, InternalAxiosRequestConfig } from 'axios';
-import { AuthResponse, Task, TaskFormData, TaskFilters } from '../types';
+import { AuthResponse, Task, TaskFormData, TaskFilters, User } from '../types';
 
 const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api/v1';
 
