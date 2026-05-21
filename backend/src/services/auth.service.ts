@@ -21,13 +21,13 @@ export class AuthService {
   private generateAccessToken(userId: string): string {
     return jwt.sign({ userId }, config.jwt.accessSecret, {
       expiresIn: config.jwt.accessExpiry,
-    });
+    } as any);
   }
 
   private generateRefreshToken(userId: string): string {
     return jwt.sign({ userId }, config.jwt.refreshSecret, {
       expiresIn: config.jwt.refreshExpiry,
-    });
+    } as any);
   }
 
   private async saveRefreshToken(userId: string, token: string): Promise<void> {
